@@ -1,0 +1,7 @@
+<div class="game-card" onclick="launchGame('CUSTOM NAME', 'GAME LINK HERE')">
+    <div class="game-thumb">🎮</div>
+    <div class="game-info">
+        <h3>CUSTOM NAME</h3>
+        <p>Instant Play</p>
+    </div>
+</div>
